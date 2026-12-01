@@ -1,5 +1,5 @@
 {
- "last_ts": "2026-12-01T10:35:00-05:00",
+ "last_ts": "2026-12-01T12:20:00-05:00",
  "trade": null,
  "history": [
   {
@@ -145,10 +145,10 @@
  ],
  "counter": 7,
  "snapshot": {
-  "updated": "2026-12-01T10:35:00-05:00",
+  "updated": "2026-12-01T12:20:00-05:00",
   "label": "XAUUSD 5m",
   "preset": "Scalping",
-  "price": 3638.10009765625,
+  "price": 3627.0,
   "trend": "Bearish",
   "score": 8.5,
   "grade": "A",
@@ -170,12 +170,12 @@
     "pts": 1
    },
    {
-    "name": "RSI 33.5",
+    "name": "RSI 37.3",
     "ok": true,
     "pts": 1
    },
    {
-    "name": "ADX 31.1",
+    "name": "ADX 27.6",
     "ok": true,
     "pts": 1.5
    },
