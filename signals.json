@@ -1,5 +1,5 @@
 {
- "last_ts": "2026-12-10T07:50:00-05:00",
+ "last_ts": "2026-12-10T09:40:00-05:00",
  "trade": null,
  "history": [
   {
@@ -521,16 +521,36 @@
    "closed": "2026-12-10T00:35:00-05:00",
    "result": "SL",
    "r": -1.0
+  },
+  {
+   "dir": -1,
+   "stage": 0,
+   "entry": 3800.699951171875,
+   "sl": 3815.5446725069614,
+   "tp1": 3788.3293500593027,
+   "tp2": 3775.958748946731,
+   "tp3": 3763.5881478341585,
+   "score": 9.0,
+   "grade": "A",
+   "atrRatio": 1.9358969187081685,
+   "rr": 2.5,
+   "time": "2026-12-10 09:05 EST",
+   "id": 27,
+   "sl0": 3815.5446725069614,
+   "opened": "2026-12-10T09:05:00-05:00",
+   "closed": "2026-12-10T09:30:00-05:00",
+   "result": "SL",
+   "r": -1.0
   }
  ],
- "counter": 26,
+ "counter": 27,
  "snapshot": {
-  "updated": "2026-12-10T07:50:00-05:00",
+  "updated": "2026-12-10T09:40:00-05:00",
   "label": "XAUUSD 5m",
   "preset": "Scalping",
-  "price": 3804.10009765625,
-  "trend": "Bullish",
-  "score": 5.0,
+  "price": 3787.300048828125,
+  "trend": "Bearish",
+  "score": 7.5,
   "grade": "B",
   "status": "No Trade",
   "factors": [
@@ -541,7 +561,7 @@
    },
    {
     "name": "Higher-TF bias",
-    "ok": false,
+    "ok": true,
     "pts": 2
    },
    {
@@ -550,23 +570,23 @@
     "pts": 1
    },
    {
-    "name": "RSI 53.2",
+    "name": "RSI 38.6",
     "ok": true,
     "pts": 1
    },
    {
-    "name": "ADX 19.1",
+    "name": "ADX 19.2",
     "ok": false,
     "pts": 1.5
    },
    {
     "name": "Volatility",
-    "ok": true,
+    "ok": false,
     "pts": 1
    },
    {
     "name": "MACD momentum",
-    "ok": false,
+    "ok": true,
     "pts": 1.5
    }
   ]
