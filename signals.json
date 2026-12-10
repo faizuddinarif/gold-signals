@@ -1,5 +1,5 @@
 {
- "last_ts": "2026-12-10T02:40:00-05:00",
+ "last_ts": "2026-12-10T04:40:00-05:00",
  "trade": null,
  "history": [
   {
@@ -525,13 +525,13 @@
  ],
  "counter": 26,
  "snapshot": {
-  "updated": "2026-12-10T02:40:00-05:00",
+  "updated": "2026-12-10T04:40:00-05:00",
   "label": "XAUUSD 5m",
   "preset": "Scalping",
-  "price": 3797.10009765625,
+  "price": 3786.89990234375,
   "trend": "Bearish",
-  "score": 8.5,
-  "grade": "A",
+  "score": 7.0,
+  "grade": "B",
   "status": "No Trade",
   "factors": [
    {
@@ -550,12 +550,12 @@
     "pts": 1
    },
    {
-    "name": "RSI 42.5",
+    "name": "RSI 44.9",
     "ok": true,
     "pts": 1
    },
    {
-    "name": "ADX 12.7",
+    "name": "ADX 18.2",
     "ok": false,
     "pts": 1.5
    },
@@ -566,7 +566,7 @@
    },
    {
     "name": "MACD momentum",
-    "ok": true,
+    "ok": false,
     "pts": 1.5
    }
   ]
