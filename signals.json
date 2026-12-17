@@ -1,6 +1,22 @@
 {
- "last_ts": "2026-12-17T02:35:00-05:00",
- "trade": null,
+ "last_ts": "2026-12-17T03:20:00-05:00",
+ "trade": {
+  "dir": -1,
+  "stage": 0,
+  "entry": 3691.0,
+  "sl": 3695.728760463899,
+  "tp1": 3687.0593662800843,
+  "tp2": 3683.118732560168,
+  "tp3": 3679.1780988402525,
+  "score": 8.5,
+  "grade": "A",
+  "atrRatio": 1.0590268567687071,
+  "rr": 2.5,
+  "time": "2026-12-17 03:00 EST",
+  "id": 38,
+  "sl0": 3695.728760463899,
+  "opened": "2026-12-17T03:00:00-05:00"
+ },
  "history": [
   {
    "dir": 1,
@@ -603,16 +619,16 @@
    "r": -1.0
   }
  ],
- "counter": 37,
+ "counter": 38,
  "snapshot": {
-  "updated": "2026-12-17T02:35:00-05:00",
+  "updated": "2026-12-17T03:20:00-05:00",
   "label": "XAUUSD 5m",
   "preset": "Scalping",
-  "price": 3704.699951171875,
-  "trend": "Bullish",
-  "score": 8.5,
-  "grade": "A",
-  "status": "No Trade",
+  "price": 3691.39990234375,
+  "trend": "Bearish",
+  "score": 7.0,
+  "grade": "B",
+  "status": "Active",
   "factors": [
    {
     "name": "Trend (EMA)",
@@ -630,12 +646,12 @@
     "pts": 1
    },
    {
-    "name": "RSI 58.6",
+    "name": "RSI 34.8",
     "ok": true,
     "pts": 1
    },
    {
-    "name": "ADX 8.0",
+    "name": "ADX 18.5",
     "ok": false,
     "pts": 1.5
    },
@@ -646,7 +662,7 @@
    },
    {
     "name": "MACD momentum",
-    "ok": true,
+    "ok": false,
     "pts": 1.5
    }
   ]
