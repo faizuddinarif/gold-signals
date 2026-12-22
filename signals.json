@@ -1,5 +1,5 @@
 {
- "last_ts": "2026-12-22T01:10:00-05:00",
+ "last_ts": "2026-12-22T02:25:00-05:00",
  "trade": null,
  "history": [
   {
@@ -605,12 +605,12 @@
  ],
  "counter": 47,
  "snapshot": {
-  "updated": "2026-12-22T01:10:00-05:00",
+  "updated": "2026-12-22T02:25:00-05:00",
   "label": "XAUUSD 5m",
   "preset": "Scalping",
-  "price": 3620.699951171875,
-  "trend": "Bullish",
-  "score": 4.0,
+  "price": 3614.0,
+  "trend": "Bearish",
+  "score": 7.0,
   "grade": "B",
   "status": "No Trade",
   "factors": [
@@ -621,7 +621,7 @@
    },
    {
     "name": "Higher-TF bias",
-    "ok": false,
+    "ok": true,
     "pts": 2
    },
    {
@@ -630,12 +630,12 @@
     "pts": 1
    },
    {
-    "name": "RSI 49.4",
-    "ok": false,
+    "name": "RSI 44.0",
+    "ok": true,
     "pts": 1
    },
    {
-    "name": "ADX 17.7",
+    "name": "ADX 13.7",
     "ok": false,
     "pts": 1.5
    },
